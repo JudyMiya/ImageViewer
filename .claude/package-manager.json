@@ -1,0 +1,7 @@
+{
+  "packageManager": "swift",
+  "buildCommand": "swift build",
+  "testCommand": "swift test --enable-code-coverage",
+  "formatCommand": "swift-format format --in-place --recursive .",
+  "lintCommand": "swiftlint"
+}

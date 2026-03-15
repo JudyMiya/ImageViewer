@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(swift build:*)",
+      "Bash(chmod +x /tmp/manual_test.sh)",
+      "Bash(/tmp/manual_test.sh)",
+      "Bash(swift test_viewmodel.swift -I .build/debug -L .build/debug -lImageViewer)"
+    ]
+  }
+}

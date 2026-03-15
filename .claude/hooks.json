@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "notification",
+            "message": "Swift file modified - consider running swift-format"
+          }
+        ],
+        "description": "Notify about Swift file changes"
+      }
+    ]
+  }
+}

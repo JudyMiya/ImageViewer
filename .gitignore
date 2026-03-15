@@ -1,0 +1,62 @@
+# .gitignore for Swift/macOS project
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+*.xcuserstate
+*.xcuserdatad
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Build artifacts
+*.app
+*.dSYM.zip
+*.dSYM
+*.ipa
+*.dmg
+*.zip
+
+# Test results
+*.xcresult
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# Distribution
+dist/
+release/
